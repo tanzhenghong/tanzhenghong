@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Tan Zheng Hong</h1>
-<h3 align="center">A passionate finance undergraduate that look forward to finance internship opportunities with the experience and skills of financial data analysis, machine learning, big data analytics and dashboard development projects.</h3>
+<h3 align="center">A passionate finance undergraduate that look forward to AI freelance job opportunities with the experience and skills of financial data analysis, machine learning, big data analytics, prompt engineering and dashboard development projects.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=tanzhenghong&label=Profile%20views&color=0e75b6&style=flat" alt="tanzhenghong" /> </p>
 
